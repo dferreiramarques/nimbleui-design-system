@@ -110,6 +110,10 @@ Copy the kit into each product and keep the copies in sync with `node tools/sync
 
 Issues and pull requests are welcome, especially for accessibility, mobile behaviour and patterns that two products already share. Keep to the principles above: a change that makes a theme alter layout will not be merged, and `node tools/check-theme.mjs src/tokens.css` plus `node tools/build-css.mjs --check` must pass.
 
+## Privacy
+
+Nothing you create is sent to a server: your data stays in your browser. Privacy policy: <https://dferreiramarques.github.io/nimbleui-design-system/privacy.html>
+
 ## License
 
 MIT, © 2026 David Marques.
